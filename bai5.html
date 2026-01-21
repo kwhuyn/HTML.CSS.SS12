@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - EduLearn</title>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9fafb;
+            padding: 60px 20px;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .faq-badge {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #6366F1;
+            padding: 8px 16px;
+            border-radius:5px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .faq-header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .faq-header p {
+            font-size: 16px;
+            color: #212529BF;
+            line-height: 1.6;
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+          
+        }
+
+        .faq-item {
+            background-color: #ffffff;
+            border: 1px solid #ffffff;
+            border-radius: 5px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #6366F1;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.1);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px;
+            background-color: #ffffff;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+            font-size: 16px;
+            font-weight: 600;
+            color: #212529;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: #f9fafb;
+        }
+
+        .faq-item.active .faq-question {
+            background-color: #6366F1;
+            color: #ffffff;
+        }
+
+        .faq-question-text {
+            
+            flex: 1;
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+            color: #ffffff;
+        }
+
+        .faq-icon i {
+            color: inherit;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-text {
+            padding: 25px 20px;
+            background-color: #f9fafb;
+            color: #212529;
+            font-size: 16px;
+            line-height: 1.8;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        @media (max-width: 1024px) {
+          
+        }
+
+        @media (max-width: 768px) {
+           
+        }
+
+        @media (max-width: 480px) {
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="faq-container">
+        <div class="faq-header">
+            <div class="faq-badge">Câu hỏi thường gặp</div>
+            <h1>Bạn có thắc mắc?</h1>
+            <p>Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+        </div>
+
+      
+        <div class="faq-accordion">
+        
+            <div class="faq-item active">
+                <button class="faq-question">
+                    <span class="faq-question-text">Tôi có thể học trên điện thoại không?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-text">
+                        Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi nơi.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-question-text">Chứng chỉ có được công nhận không?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-question-text">Tôi có thể hoàn tiền nếu không hài lòng?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+            </div>
+
+           
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-question-text">Làm thế nào để liên hệ với giảng viên?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-question-text">Tôi có thể tải video về để xem offline không?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

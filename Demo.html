@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 100%;
+        height: 100vh;
+        ;
+    }
+    /*mobile*/
+    @media screen and ( max-width: 480px ) {
+        .container{
+           
+            background-color: wheat;
+        }
+        
+        .cource-item{
+            width: 100%;
+            
+        }
+    }
+    /*tablet*/
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+        .container {
+        
+           background-color:hotpink;
+        }
+        .cource-item{
+            width: calc((100% - 16px) / 2);
+        }
+    }
+    /*desktop*/
+    @media screen and (min-width: 769px) and (max-width: 1279px) {
+        .container {
+      
+            background-color: lightblue;
+        }
+        .cource-item{
+            width: calc(33.33% - 16px);
+        }
+    }
+    /*large desktop*/
+    @media screen and (min-width: 1280px) {
+        .container{
+            background-color: lightgreen;
+            .cource-item{
+                width: calc((100% - 64px) / 4);
+            }
+        }
+    }
+    .header {
+        background-color: black;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 0 20px;
+}
+.list-link {
+}
+.link {
+    color: white;
+}
+.logo{
+    display: none;
+
+}
+.list-cource {
+    display: flex;
+    padding: 40px;
+    flex-wrap: wrap;
+    gap:16px;;
+
+}
+.cource-item {
+    background-color:hotpink;
+    height: 100px;
+    border: 1px solid black;
+}
+
+
+
+</style>
+<body>
+    <div class="container">
+        <header class="header">
+            <nav class="list-link">
+                <a class="link" href="">Home</a>
+                <a class="link" href="">About</a>
+                <a class="link" href="">Contact</a>
+                <a class="link" href="">Services</a>
+
+            </nav>
+            <div class="logo">🍭</div>
+        </header>
+        <div class="list-cource">
+            <div class="cource-item">1</div>
+            <div class="cource-item">2</div>
+            <div class="cource-item">3</div>
+            <div class="cource-item">4</div>
+            <div class="cource-item">5</div>
+            <div class="cource-item">6</div>
+            <div class="cource-item">7</div>
+            <div class="cource-item">8</div>
+        </div>
+    </div>
+    
+</body>
+</html>

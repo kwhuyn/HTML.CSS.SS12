@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container {
+        max-width: 1200px;
+       margin: 0 auto;
+    }
+.header {
+    height: 63px;
+    background: linear-gradient(90deg, #0d6efd,#0b5ed7);
+}
+.process {
+    background-color: #ffff;
+    border: 1px solid #dadada;
+    padding: 30px;
+}
+
+.my-learning {
+}
+.my-learning .list-cource {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.course-recommend {
+}
+.course-item {
+    border: 1px solid #dadada;
+    padding: 16px;
+}
+@media screen and ( max-width: 480px ) {
+   
+    }
+
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+       
+    }
+ 
+    @media screen and (min-width: 769px) and (max-width: 1279px) {
+    
+    }
+    
+    @media screen and (min-width: 1280px) {
+        .container .course-item {
+            flex:0 0 calc((100% - 32px) / 3);
+           
+        }
+    }
+</style>
+<body>
+    <div class="container">
+   
+        <div class="header">Header</div>
+        </div>
+    
+        <section class="process">process</section>
+   
+        <section class="my-learning">
+            <div class="list-cource">
+                <div class="cource-item">1</div>
+                <div class="cource-item">2</div>
+                <div class="cource-item">3</div>
+                <div class="cource-item">4</div>
+                <div class="cource-item">5</div>
+                <div class="cource-item">6</div>
+            </div>
+        </section>
+      
+        <section class="course-recommend">
+            <div class="course-item">Course 1</div>
+            <div class="course-item">Course 2</div>
+            <div class="course-item">Course 3</div>
+            <div class="course-item">Course 4</div>
+            <div class="course-item">Course 5</div>
+            <div class="course-item">Course 6</div>
+            <div class="course-item">Course 7</div>
+            <div class="course-item">Course 8</div>
+        </section>
+    </div>
+</body>
+</html>
